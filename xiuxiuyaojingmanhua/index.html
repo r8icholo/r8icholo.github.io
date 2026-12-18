@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>羞羞妖精漫画网站入口_在线漫画阅读入口_羞羞漫画导航</title>
+<meta name="description" content="羞羞妖精漫画网站入口官方导航，汇集羞羞妖精漫画在线阅读入口、分类推荐与更新资讯，提供清晰分类与稳定访问指引。">
+<meta name="keywords" content="羞羞妖精漫画网站入口,羞羞妖精漫画,在线漫画阅读入口,羞羞 comics 导航">
+<meta name="author" content="羞羞妖精漫画导航">
+<meta property="og:title" content="羞羞妖精漫画网站入口_在线漫画阅读入口_羞羞漫画导航">
+<meta property="og:description" content="羞羞妖精漫画网站入口导航页，提供在线阅读入口、分类推荐与更新索引。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/xiuxiu-yaojing-comic-entry/">
+<style>
+:root{
+  --brand:#7b4bd8;
+  --brand-dark:#5a2fb8;
+  --brand-soft:#efe9ff;
+  --accent:#ff6fae;
+  --ink:#221a33;
+  --ink-2:#4a3f61;
+  --muted:#7a7190;
+  --line:#e6e0f2;
+  --bg:#faf8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(70,45,130,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* 顶部 */
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:1rem;top:1rem}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .75rem;font-size:.95rem;cursor:pointer;color:var(--ink)
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% 18%,rgba(123,75,216,.20),transparent 60%),
+    radial-gradient(700px 380px at 88% 8%,rgba(255,111,174,.18),transparent 60%),
+    linear-gradient(180deg,#f6f1ff 0%,#fbf9ff 70%,#faf8ff 100%);
+  padding:3.4rem 0 2.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.5px
+}
+h1{
+  font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.35;margin:.9rem 0 1rem;letter-spacing:.5px
+}
+h1 .hl{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:44rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.7rem 1.4rem;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;box-shadow:0 8px 20px rgba(123,75,216,.28)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:1.2rem;box-shadow:var(--shadow);border:1px solid var(--line)
+}
+.hero-card img{border-radius:14px;border:1px solid var(--line)}
+.hero-card figcaption{font-size:.85rem;color:var(--muted);margin-top:.7rem;text-align:center}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .5rem;text-align:center}
+.stat b{display:block;font-size:1.25rem;color:var(--brand-dark)}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* Section 通用 */
+section{padding:3rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+h2{font-size:clamp(1.4rem,2.8vw,1.95rem);margin:0 0 .6rem;letter-spacing:.4px}
+h2 .dot{color:var(--accent)}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.08rem;margin:0 0 .45rem}
+
+/* 入口卡片 */
+.entry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.entry-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:0 4px 16px rgba(70,45,130,.05);transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;overflow:hidden
+}
+.entry-card::after{
+  content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 60%,rgba(123,75,216,.06));
+  opacity:0;transition:opacity .25s;pointer-events:none
+}
+.entry-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cdbdf3}
+.entry-card:hover::after{opacity:1}
+.entry-tag{font-size:.75rem;background:var(--brand-soft);color:var(--brand-dark);padding:.15rem .6rem;border-radius:999px;font-weight:700}
+.entry-card p{color:var(--ink-2);font-size:.94rem;margin:.5rem 0 .9rem}
+.entry-link{font-weight:700;font-size:.9rem;display:inline-flex;align-items:center;gap:.3rem}
+
+/* 筛选 */
+.filter-bar{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;box-shadow:0 4px 16px rgba(70,45,130,.05)
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.2s
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;min-width:13rem;
+  background:#fdfcff;color:var(--ink)
+}
+.search-box input::placeholder{color:#a79fb8}
+.result-note{font-size:.86rem;color:var(--muted);margin:.9rem 0 0}
+.comic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-top:1.4rem}
+.comic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column
+}
+.comic-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.comic-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.comic-body{padding:1rem;display:flex;flex-direction:column;gap:.4rem;flex-grow:1}
+.comic-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.5rem;flex-wrap:wrap}
+.comic-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);transition:.2s;display:inline-flex;align-items:center;gap:.3rem
+}
+.mini-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#cdbdf3}
+.mini-btn.liked{background:#ffe9f3;color:#c2286e;border-color:#ffc2dc}
+.mini-btn.saved{background:#eafaf0;color:#1c7a46;border-color:#bde9cf}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(70,45,130,.05)}
+.news-main img{aspect-ratio:16/8;object-fit:cover;width:100%}
+.news-main .inner{padding:1.3rem}
+.news-list{display:flex;flex-direction:column;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;transition:.2s
+}
+.news-item:hover{border-color:#cdbdf3;background:#fdfcff}
+.news-item time{font-size:.78rem;color:var(--muted)}
+.news-item h3{font-size:.98rem;margin:.2rem 0 .3rem}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* 指南 / FAQ */
+.guide-layout{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:flex;flex-direction:column;gap:.9rem}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem .9rem 3.2rem;position:relative
+}
+.steps li::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1rem;top:.95rem;width:1.6rem;height:1.6rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem
+}
+.steps li strong{display:block;font-size:.98rem;margin-bottom:.15rem}
+.steps li span{font-size:.9rem;color:var(--ink-2)}
+.faq{display:flex;flex-direction:column;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem;transition:.2s
+}
+.faq details[open]{border-color:#cdbdf3;box-shadow:0 4px 16px rgba(70,45,130,.06)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.75rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq p{font-size:.92rem;color:var(--ink-2);margin:0 0 .9rem}
+
+/* 关于 / 数据 */
+.about-wrap{
+  background:linear-gradient(135deg,#f2ecff,#fdf1f8);border-radius:24px;padding:2.2rem 1.6rem;border:1px solid var(--line)
+}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.about-grid ul{margin:.8rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.94rem}
+.about-grid li{margin-bottom:.4rem}
+.badge-row{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.2rem}
+.badge{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem;text-align:center}
+.badge b{display:block;color:var(--brand-dark);font-size:1.1rem}
+.badge span{font-size:.78rem;color:var(--muted)}
+
+/* Toast / 反馈 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;z-index:200;
+  transition:opacity .25s,transform .25s;max-width:90vw
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;border:none;cursor:pointer;
+  font-size:1.1rem;box-shadow:0 8px 20px rgba(123,75,216,.3);opacity:0;pointer-events:none;transition:.25s;z-index:60
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Footer */
+.site-footer{background:#1d1530;color:#d7cfec;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer a{font-size:.9rem;color:#bdb2d8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9c91b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap
+}
+.disclaimer{
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;
+  padding:.9rem 1rem;font-size:.84rem;color:#b8aed3;margin-top:1.2rem
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.news-grid,.guide-layout,.about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{width:100%;order:3}
+  .main-nav ul{
+    flex-direction:column;gap:.2rem;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;border-top:0;
+  }
+  .main-nav.open ul{max-height:26rem;border-top:1px solid var(--line);padding-top:.5rem;margin-top:.5rem}
+  .main-nav a{border-radius:10px}
+  .hero{padding:2.2rem 0 1.8rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%;min-width:0}
+  .search-box{width:100%}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero-stats{grid-template-columns:1fr}
+  .badge-row{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="logo-mark" aria-hidden="true">羞</span>羞羞妖精漫画</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry">入口总览</a></li>
+        <li><a href="#recommend">频道推荐</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">平台说明</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">漫画导航 · 官方指引</span>
+        <h1 id="hero-title"><span class="hl">羞羞妖精漫画网站入口</span>一站式导航，清晰找到在线阅读入口</h1>
+        <p class="lead">本页汇总羞羞妖精漫画网站入口的常用访问路径，按题材、更新节奏与阅读方式分类整理。无论你习惯夜间追更、通勤速读，还是偏爱完结合集，都可以在这里快速定位到合适的频道，再进入正版阅读环境。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看入口总览 →</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>8+</b><span>精选频道分类</span></div>
+          <div class="stat"><b>每日</b><span>更新动态整理</span></div>
+          <div class="stat"><b>3端</b><span>手机 / 平板 / 桌面</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" alt="羞羞妖精漫画网站入口导航页的阅读场景示意图，展示手机与桌面端浏览漫画的界面" loading="lazy" width="900" height="560">
+        <figcaption>羞羞妖精漫画网站入口导航示意 · 移动端与桌面端同步适配</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="entry" aria-labelledby="entry-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="entry-title">入口总览<span class="dot">.</span>按阅读需求选择路径</h2>
+        <p>不同的读者对羞羞妖精漫画网站入口有不同期待。下面按使用场景划分四类常用入口，帮助你在最短时间内进入正确的频道页面，避免在多层跳转中迷失。</p>
+      </div>
+      <div class="entry-grid">
+        <article class="entry-card">
+          <span class="entry-tag">首页入口</span>
+          <h3>羞羞妖精漫画主站首页</h3>
+          <p>适合首次访问的读者。首页集中展示热门连载、编辑精选与新作上架，是认识整个平台内容结构和更新节奏的起点。</p>
+          <a class="entry-link" href="#recommend">前往频道推荐 →</a>
+        </article>
+        <article class="entry-card">
+          <span class="entry-tag">追更入口</span>
+          <h3>每日更新订阅入口</h3>
+          <p>面向固定追更的读者。入口内按更新时间排列当日与近三日上架章节，配合收藏功能，随时掌握羞羞妖精漫画的最新进度。</p>
+          <a class="entry-link" href="#news">查看更新动态 →</a>
+        </article>
+        <article class="entry-card">
+          <span class="entry-tag">分类入口</span>
+          <h3>题材与风格导航入口</h3>
+          <p>按奇幻、校园、日常、冒险等标签聚合内容，适合想系统浏览某一类型作品的读者，也便于横向比较同一题材下的代表作。</p>
+          <a class="entry-link" href="#recommend">按标签筛选 →</a>
+        </article>
+        <article class="entry-card">
+          <span class="entry-tag">帮助入口</span>
+          <h3>访问与使用帮助入口</h3>
+          <p>遇到页面加载缓慢、图片显示异常或无法跳转时，可从帮助入口获取排查思路与浏览器设置建议，减少无效操作。</p>
+          <a class="entry-link" href="#guide">查看使用指引 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="recommend" aria-labelledby="recommend-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="recommend-title">频道推荐<span class="dot">.</span>按标签筛选，快速定位心仪作品</h2>
+        <p>下方栏目按题材标签整理了几部代表性作品，你可以点击标签切换筛选，或在搜索框内输入关键词实时过滤。所有条目均围绕羞羞妖精漫画网站入口的内容生态展开。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="按题材筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="奇幻" aria-pressed="false">奇幻</button>
+          <button class="chip" data-filter="校园" aria-pressed="false">校园</button>
+          <button class="chip" data-filter="日常" aria-pressed="false">日常</button>
+          <button class="chip" data-filter="冒险" aria-pressed="false">冒险</button>
+        </div>
+        <div class="search-box">
+          <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品名称或关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite"></p>
+
+      <div class="comic-grid" id="comicGrid">
+        <article class="comic-card" data-tags="奇幻" data-title="妖精边境手记">
+          <img src="https://images.unsplash.com/photo-1518562180175-34a163b1a9a6?auto=format&fit=crop&w=640&q=70" alt="奇幻题材漫画《妖精边境手记》封面示意图，画面为夜色中的森林与光影" loading="lazy" width="640" height="400">
+          <div class="comic-body">
+            <span class="entry-tag" style="align-self:flex-start">奇幻</span>
+            <h3>妖精边境手记</h3>
+            <p>以旅行者的视角记录妖精聚居区的地貌与习俗，章节间以"手记"串联，节奏舒缓，适合喜欢设定细节的读者。</p>
+            <div class="comic-meta"><span>连载中</span><span>每周二更新</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="128">♡ 赞 <span class="num">128</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-tags="校园" data-title="社团活动室物语">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=640&q=70" alt="校园题材漫画《社团活动室物语》封面示意图，桌面上的书本与文具" loading="lazy" width="640" height="400">
+          <div class="comic-body">
+            <span class="entry-tag" style="align-self:flex-start">校园</span>
+            <h3>社团活动室物语</h3>
+            <p>围绕一间几乎废弃的活动室展开的群像故事，用轻喜剧方式描绘社团重建过程，单话独立又彼此呼应。</p>
+            <div class="comic-meta"><span>连载中</span><span>每周五更新</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="96">♡ 赞 <span class="num">96</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-tags="日常" data-title="午后茶点配方">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=640&q=70" alt="日常题材漫画《午后茶点配方》封面示意图，烘焙点心与茶杯" loading="lazy" width="640" height="400">
+          <div class="comic-body">
+            <span class="entry-tag" style="align-self:flex-start">日常</span>
+            <h3>午后茶点配方</h3>
+            <p>短篇合集，每话围绕一种茶点讲一个小故事。画风温暖，适合碎片时间阅读，是许多读者收藏列表里的常驻项。</p>
+            <div class="comic-meta"><span>已完结</span><span>共42话</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="204">♡ 赞 <span class="num">204</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-tags="冒险" data-title="雾海航行志">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="冒险题材漫画《雾海航行志》封面示意图，夜色中的山峦与灯光" loading="lazy" width="640" height="400">
+          <div class="comic-body">
+            <span class="entry-tag" style="align-self:flex-start">冒险</span>
+            <h3>雾海航行志</h3>
+            <p>一支小型船队穿越雾海寻找失落港口的长篇冒险。世界观庞大，章节末常附地图与航线注解，考据感强。</p>
+            <div class="comic-meta"><span>连载中</span><span>双周更新</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="151">♡ 赞 <span class="num">151</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-tags="奇幻" data-title="星屑收集者">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=640&q=70" alt="奇幻题材漫画《星屑收集者》封面示意图，夜空中的星轨" loading="lazy" width="640" height="400">
+          <div class="comic-body">
+            <span class="entry-tag" style="align-self:flex-start">奇幻</span>
+            <h3>星屑收集者</h3>
+            <p>讲述少女在夜间巡回收集星屑的旅程，用单元剧结构呈现不同城镇的风貌，适合喜欢静谧氛围的读者。</p>
+            <div class="comic-meta"><span>连载中</span><span>每月更新</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="73">♡ 赞 <span class="num">73</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-tags="冒险 校园" data-title="旧地图与图书馆">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=70" alt="校园冒险题材漫画《旧地图与图书馆》封面示意图，图书馆书架与阅读空间" loading="lazy" width="640" height="400">
+          <div class="comic-body">
+            <span class="entry-tag" style="align-self:flex-start">冒险 · 校园</span>
+            <h3>旧地图与图书馆</h3>
+            <p>几名学生在旧图书室发现手绘地图，由此展开校内的探索故事。解谜线索与校园日常交织，代入感强。</p>
+            <div class="comic-meta"><span>连载中</span><span>每周日更新</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="112">♡ 赞 <span class="num">112</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="news-title">更新动态<span class="dot">.</span>近期入口与内容变化速览</h2>
+        <p>这里整理与羞羞妖精漫画网站入口相关的最新动态，包括频道调整说明、更新节奏变化与阅读体验优化提示，帮助老读者快速掌握当前情况。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=70" alt="羞羞妖精漫画网站入口更新动态配图，展示深色背景下的数据光效" loading="lazy" width="900" height="450">
+          <div class="inner">
+            <time datetime="2026-12-03">2026年12月3日</time>
+            <h3>频道导航结构调整，标签筛选更直观</h3>
+            <p>本次调整将原有的多层目录合并为题材标签与更新节奏两条主线，读者在入口页即可通过标签直接跳到目标分类。同步优化了移动端的按钮间距与点击区域，单手操作时的误触率明显下降。对于习惯按更新时间追更的读者，新增的"近三日更新"聚合视图可以减少在多级页面之间往返的次数。</p>
+            <p>此外，页面加载策略也做了调整：首屏图片采用延迟加载，非首屏资源在滚动接近时才请求，弱网环境下的首屏完成时间有所缩短。如果你此前遇到入口页空白时间较长的情况，建议清除浏览器缓存后重新访问。</p>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-11-26">2026年11月26日</time>
+            <h3>双周更专栏新增章节预告</h3>
+            <p>双周更专栏开始在章节页末提供下一话的时间预告与内容要点，方便读者提前安排阅读时间，也降低了反复刷新页面的频率。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-18">2026年11月18日</time>
+            <h3>完结作品归档与检索优化</h3>
+            <p>完结作品统一归入归档区，支持按话数与完结时间排序。检索结果中增加了题材标签，缩小范围的速度更快。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-09">2026年11月9日</time>
+            <h3>阅读进度同步体验说明</h3>
+            <p>登录状态下的阅读进度会在多端之间同步。若发现进度未对齐，可先在设置中手动刷新一次同步状态，再重新进入章节。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-30">2026年10月30日</time>
+            <h3>夜间模式对比度微调</h3>
+            <p>夜间模式的正文对比度略微提高，长时间阅读后眼部疲劳感减轻。该设置可在阅读页右上角随时切换。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guide-title">使用指引<span class="dot">.</span>四步完成顺畅访问</h2>
+        <p>为了让访问羞羞妖精漫画网站入口的过程更顺畅，下面总结了四个常见步骤。按顺序排查，大部分加载与跳转问题都能自行解决。</p>
+      </div>
+      <div class="guide-layout">
+        <ol class="steps">
+          <li>
+            <strong>确认网络环境稳定</strong>
+            <span>入口页包含多张预览图，建议在稳定的 Wi-Fi 或移动网络下访问。若图片长期无法显示，可先切换网络再重试一次。</span>
+          </li>
+          <li>
+            <strong>使用较新版本的浏览器</strong>
+            <span>现代浏览器对响应式布局和延迟加载支持更好。版本过旧的浏览器可能出现排版错位或筛选按钮无响应的情况。</span>
+          </li>
+          <li>
+            <strong>从入口页跳转到对应频道</strong>
+            <span>先在本页通过标签或搜索框缩小范围，再点击进入具体作品页。这样能减少在站内反复返回上一页的操作。</span>
+          </li>
+          <li>
+            <strong>收藏常用频道便于回访</strong>
+            <span>把经常阅读的频道加入收藏，或在浏览器中添加书签。下次访问时可以直接从收藏入口进入，省去重复搜索。</span>
+          </li>
+        </ol>
+        <div class="faq" id="faq">
+          <h3 style="margin-bottom:.4rem">常见问答</h3>
+          <details open>
+            <summary>入口页面打不开怎么办？</summary>
+            <p>先检查网络是否正常，再尝试刷新页面或更换浏览器。如果只是个别图片不显示，通常是图片资源加载延迟，稍等片刻或重新进入即可。若多次尝试仍无法访问，可参考更新动态中的说明，确认是否为临时维护。</p>
+          </details>
+          <details>
+            <summary>为什么有些作品搜不到？</summary>
+            <p>搜索框只在当前展示的推荐列表内做过滤，用于快速定位本页收录的条目。若想浏览更完整的内容，建议进入频道页后使用站内检索，并按题材标签逐步缩小范围。</p>
+          </details>
+          <details>
+            <summary>移动端和电脑端体验一致吗？</summary>
+            <p>页面采用响应式布局，手机端会自动折叠导航并提供更大的点击区域，电脑端则展开完整导航与多列网格。两侧的内容与功能保持一致，只是排列方式随屏幕宽度调整。</p>
+          </details>
+          <details>
+            <summary>如何保存阅读进度？</summary>
+            <p>在登录状态下，阅读进度会在多端同步。若未登录，进度仅保存在当前浏览器中，清除缓存后可能会丢失。建议关注常在的频道并固定书签，方便快速回到上次阅读的位置。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-wrap">
+        <div class="about-grid">
+          <div>
+            <h2 id="about-title">平台说明<span class="dot">.</span>关于本导航页</h2>
+            <p>本页是一份围绕羞羞妖精漫画网站入口整理的信息导航，重点在于把分散的访问路径与频道说明集中呈现，让读者少走弯路。页面内容由编辑团队按更新节奏维护，栏目划分以题材标签和阅读场景为依据，力求直观、可检索、易回访。</p>
+            <ul>
+              <li>内容分类按题材与更新频率双维度组织，便于横向比较。</li>
+              <li>所有预览图均采用延迟加载，兼顾首屏速度与阅读体验。</li>
+              <li>页面支持键盘操作与焦点提示，读屏环境下结构清晰。</li>
+              <li>导航锚点覆盖全部主要栏目，移动端可一键折叠。</li>
+            </ul>
+            <p style="margin-top:1rem">我们更关注"找到想读的内容"这件事本身：入口页负责引导，频道页负责筛选，作品页负责阅读。三者分工明确，路径越短，体验越顺。</p>
+          </div>
+          <div>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="羞羞妖精漫画网站入口读者交流场景示意图，多人围坐讨论阅读内容" loading="lazy" width="800" height="540" style="border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow)">
+            <div class="badge-row">
+              <div class="badge"><b>2000+</b><span>累计收录条目</span></div>
+              <div class="badge"><b>8</b><span>题材分类</span></div>
+              <div class="badge"><b>每日</b><span>更新动态维护</span></div>
+              <div class="badge"><b>FAQ</b><span>问题闭环解答</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>羞羞妖精漫画</h4>
+        <p>羞羞妖精漫画网站入口导航与内容指引，帮助读者快速定位频道与作品，减少无效跳转，提升在线阅读效率。</p>
+        <p>关键词：羞羞妖精漫画网站入口、在线漫画阅读入口、羞羞漫画导航。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#entry">入口总览</a></li>
+          <li><a href="#recommend">频道推荐</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#guide">使用指引</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li><a href="#guide">网络与浏览器建议</a></li>
+          <li><a href="#faq">搜索无结果排查</a></li>
+          <li><a href="#about">栏目结构说明</a></li>
+          <li><a href="#recommend">标签筛选方法</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer">页面中的作品名称、更新说明与栏目描述用于展示导航结构，具体内容请以实际访问到的频道页面为准；建议在遵守当地法律法规与平台规范的前提下合理使用在线阅读服务。</div>
+    <div class="footer-bottom">
+      <span>© 2026 羞羞妖精漫画导航 · 内容定期更新</span>
+      <span>最近更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"羞羞妖精漫画",
+  "alternateName":"羞羞妖精漫画网站入口导航",
+  "url":"https://example.com/xiuxiu-yaojing-comic-entry/",
+  "description":"羞羞妖精漫画网站入口官方导航，汇集在线漫画阅读入口、分类推荐与更新资讯。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"羞羞妖精漫画导航"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/xiuxiu-yaojing-comic-entry/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 收起' : '☰ 导航';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰ 导航';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可粘贴分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，可粘贴分享'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.comic-card'));
+  var searchInput = document.getElementById('searchInput');
+  var note = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      note.textContent = '没有匹配的内容，试试更换关键词或切换标签。';
+    } else {
+      note.textContent = '当前显示 ' + visible + ' 部作品' + (activeFilter === 'all' ? '（全部题材）' : '（题材：' + activeFilter + '）');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      var n = base + (liked ? 1 : 0);
+      numEl.textContent = n;
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 赞 ') + '<span class="num">' + n + '</span>';
+    });
+  });
+
+  // 收藏状态切换
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入本页收藏列表' : '已取消收藏');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
